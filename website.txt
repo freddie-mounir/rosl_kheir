@@ -1,0 +1,14 @@
+site contain 
+* home page
+* About us page
+* news page
+* events page
+
+tasks
+1- add google form 
+    name
+    tel
+    case (textaria)
+    goverenrate
+    region
+    

@@ -1,0 +1,111 @@
+<!-- header -->
+<header id="header" dir="rtl">
+    <!-- top header -->
+    <div class="top-header">
+        <div><a href="/contact-us.html">تواصل معنا</a></div>
+        <div>
+            <a href="/privacy.html"> سياسة الخصوصية</a>
+        </div>
+        <div>
+            <a href="tel:19999" dir="rtl">
+                <img src="/img/icons/phone.png" height="20px" width="20px" />
+                <span>19999</span>
+            </a>
+        </div>
+    </div>
+    <!-- navbar -->
+    <div id="nav-bar" class="nav-bar">
+        <div id="nav-menu">
+            <ul class="nav-menu">
+                <li class="nav-menu-list">
+                    <a href="#">الرئيسية</a>
+                </li>
+                <li class="nav-menu-list">
+                    <a href="/about-us.html">من نحن</a>
+                </li>
+                <li class="nav-menu-list">
+                    <a href="/blogs.html">الاخبار</a>
+                </li>
+                <li class="nav-menu-list">
+                    <a href="/activities.html">الانشطة</a>
+                </li>
+                <li>
+                    <!-- donate button -->
+                    <button type="button" class="header-button" data-toggle="modal"
+                    data-target="#donate"
+                    data-loading-text="Loading...">
+                        تبرع الان
+                    </button>
+                    <!-- contact us button -->
+                    <a href="/contact-us.html">
+                        <button type="button" class="header-button2">
+                            اتصل بنا
+                        </button>
+                    </a>
+                </li>
+                <!-- donate modal -->
+                <div class="modal fade" id="donate" tabindex="-1" role="dialog" aria-labelledby="myModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header center">
+                                <button type="button" class="close" data-dismiss="modal"
+                                    aria-hidden="true">&times;</button>
+                                <h4 class="modal-title" id="myModalLabel"><strong>ساهم معنا</strong></h4>
+                            </div>
+                            <div class="modal-body center">
+                                <form id="contactForm" action="php/contact-form.php" method="POST">
+                                    <div class="row">
+                                        <div class="form-group">
+                                            <div class="col-md-6">
+                                                <label>البريد الالكتروني*</label>
+                                                <input type="email" value=""
+                                                    data-msg-required="Please enter your email address."
+                                                    data-msg-email="Please enter a valid email address." maxlength="100"
+                                                    class="form-control" name="email" id="email" required>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <label>الاسم*</label>
+                                                <input type="text" value="" data-msg-required="Please enter your name."
+                                                    maxlength="100" class="form-control" name="name" id="name" required>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <label>الرسالة*</label>
+                                                <textarea maxlength="5000" data-msg-required="Please enter your message."
+                                                    rows="7" class="form-control" name="message" id="message"
+                                                    required></textarea>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <label>العنوان*</label>
+                                                <input type="text" value="" data-msg-required="Please enter the subject."
+                                                    maxlength="100" class="form-control" name="subject" id="subject" required>
+                                            </div>
+                                            <div class="col-md-12 center" style="margin: 10px;">
+                                                <input type="submit" value="ارسل الآن" class="btn btn-primary btn-lg center"
+                                                    data-loading-text="Loading...">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="modal-footer center">
+                                <button type="button" class="btn btn-default"
+                                    data-dismiss="modal">Close</button>
+
+                            </div>
+                        </div>
+                    </div>
+            </ul>
+        </div>
+        <!-- logo -->
+        <div class="header" dir="rtl">
+            <div class="logo">
+                <a href="index.html">
+                    <img alt="Tucson" width="120" height="40" data-sticky-width="134" data-sticky-height="70"
+                        src="img/Logo without slogan.png">
+                </a>
+            </div>
+        </div>
+    </div>
+</header>
+<!-- end of header -->
