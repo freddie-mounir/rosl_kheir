@@ -20,6 +20,7 @@
 
 	<!-- Vendor CSS -->
 	<link rel="stylesheet" href="vendor/bootstrap/bootstrap.css">
+	<link rel="stylesheet" href="/css/skins/bootstrap.min.css">
 	<link rel="stylesheet" href="vendor/fontawesome/css/font-awesome.css">
 	<link rel="stylesheet" href="vendor/rs-plugin/css/settings.css">
 	<link rel="stylesheet" href="vendor/owlcarousel/owl.carousel.css">
@@ -59,9 +60,17 @@
 		<header id="header">
 			<!-- top header -->
 			<div class="top-header">
-				<div><a href="/contact-us.html">تواصل معنا</a></div>
-				<div>
-					<a href="/privacy.html"> سياسة الخصوصية</a>
+				<div class="social-top flex-row">
+					<ul class="d-flex">
+						<li class="social-top"><a href="http://www.instagram.com/" target="_blank" rel="tooltip"
+								title="Instagram"><i class="fa fa-instagram" style="color: #8f1e60;"></i></a></li>
+						<li class="social-top"><a href="http://www.facebook.com/" target="_blank" rel="tooltip"
+								title="Facebook"><i class="fa fa-facebook" style="color: #3498DB;"></i></a></li>
+						<li class="social-top"><a href="http://www.youtube.com/" target="_blank" rel="tooltip"
+								title="youtube"><i class="fa fa-youtube" style="color: #bb1c13;"></i></a></li>
+						<li class="social-top"><a href="http://www.linkedin.com/" target="_blank" rel="tooltip"
+								title="Linkedin"><i class="fa fa-linkedin" style="color: #4434DB;"></i></a></li>
+					</ul>
 				</div>
 				<div>
 					<a href="tel:19999" dir="rtl">
@@ -71,441 +80,492 @@
 				</div>
 			</div>
 			<!-- navbar -->
-			<div id="nav-bar" class="nav-bar">
-				<div id="nav-menu">
-					<ul class="nav-menu">
-						<li class="nav-menu-list">
-							<a href="/index.html">الرئيسية</a>
-						</li>
-						<li class="nav-menu-list">
-							<a href="/about-us.html">من نحن</a>
-						</li>
-						<li class="nav-menu-list">
-							<a href="/blogs.html">الاخبار</a>
-						</li>
-						<li class="nav-menu-list">
-							<a href="activities.html">الانشطة</a>
-						</li>
-						<li>
-							<!-- donate button -->
-							<button type="button" class="header-button" data-toggle="modal" data-target="#donate"
-								data-loading-text="Loading...">
-								تبرع الان
-							</button>
-							<!-- contact us button -->
-							<a href="/contact-us.html">
-								<button type="button" class="header-button2">
-									اتصل بنا
+			<div class="d-flex align-items-center justify-content-around">
+				<div id="nav-bar" class="d-flex align-items-center">
+					<div id="" class="d-flex align-items-center">
+						<ul class="nav-menu align-items-center">
+							<li class="nav-menu-list">
+								<a href="index.html">الرئيسية</a>
+							</li>
+							<li class="nav-menu-list">
+								<a href="about-us.html">من نحن</a>
+							</li>
+							<li class="nav-menu-list">
+								<a href="blogs.html">الاخبار</a>
+							</li>
+							<li class="nav-menu-list">
+								<a href="activities.html">الانشطة</a>
+							</li>
+							<li class="d-flex flex-row">
+								<!-- donate button -->
+								<button type="button" style="margin-left: 5px; border: none;" class="nav-menu-list"
+									data-toggle="modal" data-target="#test">
+									تبرع الان
 								</button>
-							</a>
-						</li>
-						<!-- donate modal -->
-						<div class="modal fade" id="donate" tabindex="-1" role="dialog" aria-labelledby="myModalLabel"
-							aria-hidden="true">
-							<div class="modal-dialog">
-								<div class="modal-content">
-									<div class="modal-header center">
-										<button type="button" class="close" data-dismiss="modal"
-											aria-hidden="true">&times;</button>
-										<h4 class="modal-title" id="myModalLabel"><strong>ساهم معنا</strong></h4>
-									</div>
-									<div class="modal-body center">
-										<form id="contactForm">
-											<div class="row">
-												<div class="form-group">
-													<div class="col-md-6">
-														<label>البريد الالكتروني*</label>
-														<input type="email" value=""
-															data-msg-required="Please enter your email address."
-															data-msg-email="Please enter a valid email address."
-															maxlength="100" class="form-control" name="email" id="email"
-															required>
-													</div>
-													<div class="col-md-6">
-														<label>الاسم*</label>
-														<input type="text" value=""
-															data-msg-required="Please enter your name." maxlength="100"
-															class="form-control" name="name" id="name" required>
-													</div>
-													<div class="col-md-6">
-														<label>الرسالة*</label>
-														<textarea maxlength="5000"
-															data-msg-required="Please enter your message." rows="7"
-															class="form-control" name="message" id="message"
-															required></textarea>
-													</div>
-													<div class="col-md-6">
-														<label>العنوان*</label>
-														<input type="text" value=""
-															data-msg-required="Please enter the subject."
-															maxlength="100" class="form-control" name="subject"
-															id="subject" required>
-													</div>
-													<div class="col-md-12 center" data-toggle="#Mymodal" style="margin: 10px;">
-														<input type="submit" value="ارسل الآن"
-															class="btn btn-primary btn-lg center"
-															>
-													</div>
-												</div>
-											</div>
-										</form>
-									</div>
-									<div class="modal-footer center">
-										<button type="button" class="btn btn-default"
-											data-dismiss="modal">Close</button>
-
+								<!-- contact us button -->
+								<a class="color:teal" href="contact-us.html">
+									<button type="button" style="margin-left: 5px; border: none;"
+										class="nav-menu-list ">
+										اتصل بنا
+									</button>
+								</a>
+							</li>
+							<!-- donate modal -->
+							<div class="modal fade" id="donate" tabindex="-1" role="dialog"
+								aria-labelledby="myModalLabel" aria-hidden="true">
+								<div class="modal-dialog">
+									<div class="modal-content">
+										<!-- modal header -->
+										<div class="modal-header center">
+											<button type="button" class="close" data-dismiss="modal"
+												aria-hidden="true">&times;</button>
+											<h4 class="modal-title" id="myModalLabel"><strong>ساهم معنا</strong></h4>
+										</div>
+										<!-- modal body -->
+										<div class="modal-body center">
+											<form id="contactForm">
+												<iframe
+													src="https://docs.google.com/forms/d/e/1FAIpQLSdWQgq1NTpNeQvkGP-I7yNIuteAtVAhWbOs20PjYQPI7BbWaA/viewform?embedded=true"
+													width="500" height="700" frameborder="0" marginheight="900"
+													marginwidth="0">Loading…
+												</iframe>
+											</form>
+										</div>
 									</div>
 								</div>
 							</div>
+							<!-- test -->
+							<div class="modal fade" id="test" tabindex="-1" role="dialog"
+								aria-labelledby="myModalLabel">
+								<div class="modal-dialog" role="document">
+									<div class="modal-content">
+										<div class="modal-header">
+											<h5 class="modal-title">Modal title</h5>
+											<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+												<span aria-hidden="true">&times;</span>
+											</button>
+										</div>
+										<div class="modal-body">
+											<form id="contactForm">
+												<iframe
+													src="https://docs.google.com/forms/d/e/1FAIpQLSdWQgq1NTpNeQvkGP-I7yNIuteAtVAhWbOs20PjYQPI7BbWaA/viewform?embedded=true"
+													width="500" height="700" frameborder="0" marginheight="900"
+													marginwidth="0">Loading…
+												</iframe>
+											</form>
+										</div>
+										<div class="modal-footer">
+											<button type="button" class="btn btn-secondary"
+												data-dismiss="modal">Close</button>
+											<button type="button" class="btn btn-primary">Save changes</button>
+										</div>
+									</div>
+								</div>
+							</div>
+					</div>
 					</ul>
 				</div>
 				<!-- logo -->
-				<div class="header" dir="rtl">
-					<div class="logo">
+				<div class="">
+					<div class="logo" style="margin-left: 50px; margin-top: 0px;">
 						<a href="index.html">
-							<img alt="Tucson" width="120" height="40" data-sticky-width="134" data-sticky-height="70"
+							<img alt="rosl" width="100" height="100" data-sticky-width="50" data-sticky-height="50"
 								src="img/Logo without slogan.png">
 						</a>
 					</div>
 				</div>
 			</div>
-		</header>
-		<!-- end of header -->
+	</div>
+	</header>
+	<div role="main" class="main" dir="rtl">
 
-		<div role="main" class="main" dir="rtl">
+		<!-- Google Maps -->
+		<div id="googlemaps" class="google-map mb-3"></div>
 
-			<!-- Google Maps -->
-			<div id="googlemaps" class="google-map"></div>
+		<div class="container">
 
-			<div class="container">
+			<div class="row">
+				<div class="col-md-5">
 
-				<div class="row">
-					<div class="col-md-5">
+					<div class="featured-box featured-box-primary map-overlay">
+						<div class="box-content d-flex flex-col">
+							<h4 class="appear-animation center" data-appear-animation="fadeInLeft">
+								<strong>المكتب الرئيسي</strong>
+							</h4>
+							<ul class="list-unstyled d-flex flex-col">
+								<li class="appear-animation align-self-start" data-appear-animation="fadeInLeft"
+									data-appear-animation-delay="300"><span class="icon-rounded"><i
+											class="fa fa-map-marker"></i></span> <strong>العنوان: </strong>
+								</li>
+								<li class="appear-animation align-self-start" data-appear-animation="fadeInLeft"
+									data-appear-animation-delay="600"><span class="icon-rounded"><i
+											class="fa fa-phone"></i></span> <strong>التليفون: </strong>
+								</li>
+								<li class="appear-animation align-self-start" data-appear-animation="fadeInLeft"
+									data-appear-animation-delay="900"><span class="icon-rounded"><i
+											class="fa fa-envelope"></i></span> <strong>البريد الالكتروني:</strong>
+									<a href="mailto:mail@example.com"></a>
+								</li>
+							</ul>
 
-						<div class="featured-box featured-box-primary map-overlay">
-							<div class="box-content">
-								<h4 class="appear-animation center" data-appear-animation="fadeInLeft">
-									<strong>المكتب الرئيسي</strong>
-								</h4>
+							<hr class="appear-animation" data-appear-animation="fadeIn"
+								data-appear-animation-delay="1200" />
+
+							<div class="appear-animation" data-appear-animation="fadeIn"
+								data-appear-animation-delay="1500">
+								<h4 class="center"><strong>ساعات العمل</strong></h4>
 								<ul class="list-unstyled">
-									<li class="appear-animation" data-appear-animation="fadeInLeft"
-										data-appear-animation-delay="300"><span class="icon-rounded"><i
-												class="fa fa-map-marker"></i></span> <strong>العنوان: </strong>
-									</li>
-									<li class="appear-animation" data-appear-animation="fadeInLeft"
-										data-appear-animation-delay="600"><span class="icon-rounded"><i
-												class="fa fa-phone"></i></span> <strong>التليفون: </strong>
-									</li>
-									<li class="appear-animation" data-appear-animation="fadeInLeft"
-										data-appear-animation-delay="900"><span class="icon-rounded"><i
-												class="fa fa-envelope"></i></span> <strong>البريد الالكتروني:</strong>
-										<a href="mailto:mail@example.com"></a>
-									</li>
+									<li class="center">كل ايام الاسبوع من الاحد الي الخميس</li>
+									<li class="center">من الساعة 8 صباحا الي 5 مساءا</li>
+									<li class="center">ماعدا الجمعة والسبت</li>
 								</ul>
-
-								<hr class="appear-animation" data-appear-animation="fadeIn"
-									data-appear-animation-delay="1200" />
-
-								<div class="appear-animation" data-appear-animation="fadeIn"
-									data-appear-animation-delay="1500">
-									<h4 class="center"><strong>ساعات العمل</strong></h4>
-									<ul class="list-unstyled">
-										<li class="center">كل ايام الاسبوع من الاحد الي الخميس</li>
-										<li class="center">من الساعة 8 صباحا الي 5 مساءا</li>
-										<li class="center">ماعدا الجمعة والسبت</li>
-									</ul>
-								</div>
 							</div>
 						</div>
-
 					</div>
+
 				</div>
-
-				<div class="row">
-					<div class="col-md-6">
-						<!-- success message -->
-						<div class="alert alert-success hidden" id="contactSuccess">
-							<strong>Success!</strong> Your message has been sent to us.
-						</div>
-						<!-- error message -->
-						<div class="alert alert-danger hidden" id="contactError">
-							<strong>Error!</strong> There was an error sending your message.
-						</div>
-
-						<div class="col-md-6">
-							<h4 class="push-top center"><strong>كن علي اتصال</strong></h4>
-							<p>سنقوم بالرد علي رسائلكم في اسرع وقت ممكن..نرحب بتقديم التبرعات والتطوع
-								معنا من اجل تنمية المجتمع وبناء مجتمع قادر علي التطور
-								والابداع وركب التقدم</p>
-							<hr />
-						</div>
-
-					</div>
-					<div class="col-md-6">
-						<h2 class="short center"><strong>ارسل</strong> لنا</h2>
-						<form id="contactForm" >
-							<div class="row">
-								<div class="form-group">
-									<div class="col-md-6">
-										<label>البريد الالكتروني*</label>
-										<input type="email" value=""
-											data-msg-required="Please enter your email address."
-											data-msg-email="Please enter a valid email address." maxlength="100"
-											class="form-control" name="email" id="email" required>
-									</div>
-									<div class="col-md-6">
-										<label>الاسم*</label>
-										<input type="text" value="" data-msg-required="Please enter your name."
-											maxlength="100" class="form-control" name="name" id="name" required>
-									</div>
-									<div class="col-md-6">
-										<label>الرسالة*</label>
-										<textarea maxlength="5000" data-msg-required="Please enter your message."
-											rows="10" class="form-control" name="message" id="message"
-											required></textarea>
-									</div>
-									<div class="col-md-6">
-										<label>العنوان*</label>
-										<input type="text" value="" data-msg-required="Please enter the subject."
-											maxlength="100" class="form-control" name="subject" id="subject" required>
-									</div>
-									<div class="col-md-12 center" style="margin-top: 10px;">
-										<input type="submit" value="ارسل الآن" class="btn btn-primary btn-lg center"
-											>
-									</div>
+			</div>
+			<div id="section-message" class="col-md-12 d-flex flex-row">
+				<div id="form" class=" col-md-6">
+					<h2 class="short center"><strong>ارسل</strong> لنا</h2>
+					<form id="contactForm">
+						<div class="row">
+							<div class="form-group">
+								<div class="col-md-6 center">
+									<label>البريد الالكتروني*</label>
+									<input type="email" value="" data-msg-required="Please enter your email address."
+										data-msg-email="Please enter a valid email address." maxlength="100"
+										class="form-control" name="email" id="email" required>
+								</div>
+								<div class="col-md-6 center">
+									<label>الاسم*</label>
+									<input type="text" value="" data-msg-required="Please enter your name."
+										maxlength="100" class="form-control" name="name" id="name" required>
+								</div>
+								<div class="col-md-6 center">
+									<label>الرسالة*</label>
+									<textarea maxlength="5000" data-msg-required="Please enter your message." rows="10"
+										class="form-control" name="message" id="message" required></textarea>
+								</div>
+								<div class="col-md-6 center">
+									<label>العنوان*</label>
+									<input type="text" value="" data-msg-required="Please enter the subject."
+										maxlength="100" class="form-control" name="subject" id="subject" required>
+								</div>
+								<div class="col-md-12 center" style="margin-top: 10px;">
+									<input type="submit" value="ارسل الآن" class="btn btn-primary btn-lg center">
 								</div>
 							</div>
-						</form>
+						</div>
+					</form>
+				</div>
+				<div id="contact-us" class="col-md-6">
+					<!-- success message -->
+					<div class="alert alert-success hidden" id="contactSuccess">
+						<strong>Success!</strong> Your message has been sent to us.
+					</div>
+					<!-- error message -->
+					<div class="alert alert-danger hidden" id="contactError">
+						<strong>Error!</strong> There was an error sending your message.
+					</div>
+
+					<div class="col-md-6">
+						<h4 class="push-top center"><strong>كن علي اتصال</strong></h4>
+						<p>سنقوم بالرد علي رسائلكم في اسرع وقت ممكن..نرحب بتقديم التبرعات والتطوع
+							معنا من اجل تنمية المجتمع وبناء مجتمع قادر علي التطور
+							والابداع وركب التقدم</p>
+						<hr />
 					</div>
 				</div>
 			</div>
-			<!-- footer -->
-			<footer id="footer" dir="rtl">
-				<div class="container">
-					<div class="row">
-						<div class="col-md-4">
-							<h4 class="center">اخر الاخبار</h4>
-							<ul class="nav nav-list primary push-bottom">
-								<li><a href="blog-post-1.html">
-										بناء اسقف لقرية...</a></li>
-								<li><a href="blog-post-2.html">
-										توزيع كرتونة مواد غذائية...</a></li>
-								<li><a href="blog-post-3.html">
-										تقديم صدقات عيد الاضحي...</a></li>
-								<li><a href="blog-post-4.html">بناء مسجد جديد بقرية...</a></li>
-							</ul>
-						</div>
-						<div class="col-md-3 center">
-							<h4 class="center">اخر الانشطة</h4>
-
-							<ul class="list-unstyled recent-work">
-								<li>
-									<a class="thumb-info" href="portfolio-single.html">
-										<img class="img-responsive" src="img/projects/project-1.jpg" alt="">
-									</a>
-								</li>
-								<li>
-									<a class="thumb-info" href="portfolio-single.html">
-										<img class="img-responsive" src="img/projects/project-2.jpg" alt="">
-									</a>
-								</li>
-								<li>
-									<a class="thumb-info" href="portfolio-single.html">
-										<img class="img-responsive" src="img/projects/project-3.jpg" alt="">
-									</a>
-								</li>
-								<li>
-									<a class="thumb-info" href="portfolio-single.html">
-										<img class="img-responsive" src="img/projects/project-4.jpg" alt="">
-									</a>
-								</li>
-								<li>
-									<a class="thumb-info" href="portfolio-single.html">
-										<img class="img-responsive" src="img/projects/project-5.jpg" alt="">
-									</a>
-								</li>
-								<li>
-									<a class="thumb-info" href="portfolio-single.html">
-										<img class="img-responsive" src="img/projects/project-6.jpg" alt="">
-									</a>
-								</li>
-							</ul>
-
-							<a href="#" class="btn-flat pull-right btn-xs">View More <i
-									class="fa fa-arrow-right"></i></a>
-
-						</div>
-						<div class="col-md-3">
-							<a href="index.html" class="logo push-bottom center">
-								<img alt="Tucson - Responsive HTML5 Template" src="img/Logo without slogan.png"
-									height="100px" width="100px">
-							</a>
-							<p><strong class="fs-5">رسل الخير</strong> هي مؤسسة تنموية خيرية اجتماعية
-								تهدف الي تنمية المجتمع وازدهاره<a href="/about-us.html" class="btn-flat btn-xs">View
-									More <i class="fa fa-arrow-right"></i></a></p>
-							<div class="contact-details">
-								<ul class="contact">
-									<li>
-										<p><i class="fa fa-map-marker"></i> <strong>Address:</strong> 123 Street Name,
-											City,
-											USA</p>
-									</li>
-									<li>
-										<p><i class="fa fa-phone"></i> <strong>Phone:</strong> (123) 456-7890</p>
-									</li>
-									<li>
-										<p><i class="fa fa-envelope"></i> <strong>Email:</strong> <a
-												href="mailto:mail@example.com">mail@example.com</a></p>
-									</li>
-								</ul>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="footer-copyright">
-					<div class="container">
-						<div class="row">
-							<div class="col-md-6">
-								<p>Copyright © 2024. All Rights Reserved.</p>
-							</div>
-							<div class="col-md-6">
-								<ul class="social-icons">
-									<li><a href="http://www.twitter.com/" target="_blank" rel="tooltip"
-											title="Twitter"><i class="fa fa-twitter"></i></a></li>
-									<li><a href="http://www.facebook.com/" target="_blank" rel="tooltip"
-											title="Facebook"><i class="fa fa-facebook"></i></a></li>
-									<li><a href="http://www.google.com/" target="_blank" rel="tooltip"
-											title="Google+"><i class="fa fa-google-plus"></i></a></li>
-									<li><a href="http://www.linkedin.com/" target="_blank" rel="tooltip"
-											title="Linkedin"><i class="fa fa-linkedin"></i></a></li>
-								</ul>
-							</div>
-						</div>
-					</div>
-				</div>
-			</footer>
 		</div>
 
-	</div>
+		<!-- footer -->
+		<footer id="footer" dir="rtl">
+			<div class="container">
+				<div class="row gap-3">
+					<!-- news -->
+					<div class="col-md-4">
+						<h4 class="center">اخر الاخبار</h4>
+						<ul class="nav nav-list primary push-bottom flex-col align-items-end">
+							<li><a href="blog-post-1.html">
+									بناء اسقف لقرية...</a></li>
+							<li><a href="blog-post-2.html">
+									توزيع كرتونة مواد غذائية...</a></li>
+							<li><a href="blog-post-3.html">
+									تقديم صدقات عيد الاضحي...</a></li>
+							<li><a href="blog-post-4.html">بناء مسجد جديد بقرية...</a></li>
+						</ul>
+					</div>
+					<!-- activities -->
+					<div class="col-md-3 center flex-col">
+						<h4 class="center">اخر الانشطة</h4>
 
-	<!-- Vendor -->
-	<script src="vendor/jquery/jquery.js"></script>
-	<script src="vendor/jquery.appear/jquery.appear.js"></script>
-	<script src="vendor/jquery.easing/jquery.easing.js"></script>
-	<script src="vendor/jquery-cookie/jquery-cookie.js"></script>
-	<script src="vendor/bootstrap/bootstrap.js"></script>
-	<script src="vendor/common/common.js"></script>
-	<script src="vendor/rs-plugin/js/jquery.themepunch.tools.min.js"></script>
-	<script src="vendor/rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
-	<script src="vendor/jquery.validation/jquery.validation.js"></script>
-	<script src="vendor/jquery.stellar/jquery.stellar.js"></script>
-	<script src="vendor/jquery.easy-pie-chart/jquery.easy-pie-chart.js"></script>
-	<script src="vendor/jquery.gmap/jquery.gmap.js"></script>
-	<script src="vendor/twitterjs/twitter.js"></script>
-	<script src="vendor/isotope/jquery.isotope.js"></script>
-	<script src="vendor/owlcarousel/owl.carousel.js"></script>
-	<script src="vendor/jflickrfeed/jflickrfeed.js"></script>
-	<script src="vendor/magnific-popup/jquery.magnific-popup.js"></script>
-	<script src="vendor/vide/vide.js"></script>
+						<ul class="list-unstyled recent-work">
+							<li>
+								<a class="thumb-info">
+									<img class="img-responsive" src="" alt="">
+								</a>
+							</li>
+							<li>
+								<a class="thumb-info">
+									<img class="" src="/img/mosque.jpeg" height="65px" alt="">
+								</a>
+							</li>
+							<li>
+								<a class="thumb-info">
+									<img src="img/medicines.jpeg" height="65px" alt="">
+								</a>
+							</li>
+							<li>
+								<a class="thumb-info">
+									<img src="img/medical day.jpeg" height="65px" alt="">
+								</a>
+							</li>
+							<li>
+								<a class="thumb-info">
+									<img src="img/quran.jpg" height="65px" alt="">
+								</a>
+							</li>
+							<li>
+								<a class="thumb-info">
+									<img src="img/poor.jpg" height="65px" alt="">
+								</a>
+							</li>
+						</ul>
+						<div class="center">
+							<a href="/activities.html" class="center btn-xs">المزيد
+								<i class="fa fa-arrow-left"></i></a>
+						</div>
+					</div>
+					<!-- info -->
+					<div class="col-md-4">
+						<a href="index.html" class="logo push-bottom center">
+							<img alt="Tucson - Responsive HTML5 Template" src="img/Logo without slogan.png"
+								height="100px" width="100px">
+						</a>
+						<p><strong class="">رسل الخير</strong> هي مؤسسة تنموية خيرية اجتماعية
+							تهدف الي تنمية المجتمع وازدهاره<a href="/about-us.html" class="btn-flat btn-xs">المزيد
+							</a></p>
+						<div class="contact-details center">
+							<ul class="contact">
+								<li>
+									<p id="address">
+										<strong>العنوان :</strong>
+										<i class="fa fa-map-marker"></i>
+									</p>
+								</li>
+								<li>
+									<p>
+										<i class="fa fa-phone"></i>
+										<strong>Phone:</strong> (123) 456-7890
+									</p>
+								</li>
+								<li>
+									<p>
+										<strong>Email:</strong>
+										<i class="fa fa-envelope"></i>
+										<a href="mailto:mail@example.com">mail@example.com</a>
+									</p>
+								</li>
 
-	<!-- Theme Base, Components and Settings -->
-	<script src="js/theme.js"></script>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="footer-copyright">
+				<div class="container">
+					<div class="row">
+						<div class="col-md-6">
+							<p>Copyright © 2024. All Rights Reserved.</p>
+						</div>
+						<div class="col-md-6">
+							<ul class="social-icons">
+								<li><a href="http://www.twitter.com/" target="_blank" rel="tooltip" title="Twitter"><i
+											class="fa fa-twitter"></i></a></li>
+								<li><a href="http://www.facebook.com/" target="_blank" rel="tooltip" title="Facebook"><i
+											class="fa fa-facebook"></i></a></li>
+								<li><a href="http://www.google.com/" target="_blank" rel="tooltip" title="Google+"><i
+											class="fa fa-google-plus"></i></a></li>
+								<li><a href="http://www.linkedin.com/" target="_blank" rel="tooltip" title="Linkedin"><i
+											class="fa fa-linkedin"></i></a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+		<!-- Vendor -->
+		<script src="vendor/jquery/jquery.js"></script>
+		<script src="vendor/jquery.appear/jquery.appear.js"></script>
+		<script src="vendor/jquery.easing/jquery.easing.js"></script>
+		<script src="vendor/jquery-cookie/jquery-cookie.js"></script>
+		<script src="vendor/bootstrap/bootstrap.js"></script>
+		<script src="vendor/common/common.js"></script>
+		<script src="vendor/rs-plugin/js/jquery.themepunch.tools.min.js"></script>
+		<script src="vendor/rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
+		<script src="vendor/jquery.validation/jquery.validation.js"></script>
+		<script src="vendor/jquery.stellar/jquery.stellar.js"></script>
+		<script src="vendor/jquery.easy-pie-chart/jquery.easy-pie-chart.js"></script>
+		<script src="vendor/jquery.gmap/jquery.gmap.js"></script>
+		<script src="vendor/twitterjs/twitter.js"></script>
+		<script src="vendor/isotope/jquery.isotope.js"></script>
+		<script src="vendor/owlcarousel/owl.carousel.js"></script>
+		<script src="vendor/jflickrfeed/jflickrfeed.js"></script>
+		<script src="vendor/magnific-popup/jquery.magnific-popup.js"></script>
+		<script src="vendor/vide/vide.js"></script>
 
-	<!-- Specific Page Vendor and Views -->
-	<script src="js/views/view.contact.js"></script>
+		<!-- Theme Base, Components and Settings -->
+		<script src="js/theme.js"></script>
 
-	<!-- Theme Custom -->
-	<script src="js/custom.js"></script>
+		<!-- Theme Custom -->
+		<script src="js/custom.js"></script>
 
-	<!-- Theme Initialization Files -->
-	<script src="js/theme.init.js"></script>
+		<!-- Theme Initialization Files -->
+		<script src="js/theme.init.js"></script>
 
-	<script src="http://maps.google.com/maps/api/js?sensor=false"></script>
-	<script>
+		<!-- Google Analytics: Change UA-XXXXX-X to be your site's ID. Go to http://www.google.com/analytics/ for more information.
+					<script type="text/javascript">
+					
+						var _gaq = _gaq || [];
+						_gaq.push(['_setAccount', 'UA-12345678-1']);
+						_gaq.push(['_trackPageview']);
+					
+						(function() {
+						var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+						ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+						var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+						})();
+					
+					</script>
+					 -->
 
-		/*
-		Map Settings
+</body>
+
+</html>
+</div>
+
+</div>
+
+<!-- Vendor -->
+<script src="vendor/jquery/jquery.js"></script>
+<script src="vendor/jquery.appear/jquery.appear.js"></script>
+<script src="vendor/jquery.easing/jquery.easing.js"></script>
+<script src="vendor/jquery-cookie/jquery-cookie.js"></script>
+<script src="vendor/bootstrap/bootstrap.js"></script>
+<script src="vendor/common/common.js"></script>
+<script src="vendor/rs-plugin/js/jquery.themepunch.tools.min.js"></script>
+<script src="vendor/rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
+<script src="vendor/jquery.validation/jquery.validation.js"></script>
+<script src="vendor/jquery.stellar/jquery.stellar.js"></script>
+<script src="vendor/jquery.easy-pie-chart/jquery.easy-pie-chart.js"></script>
+<script src="vendor/jquery.gmap/jquery.gmap.js"></script>
+<script src="vendor/twitterjs/twitter.js"></script>
+<script src="vendor/isotope/jquery.isotope.js"></script>
+<script src="vendor/owlcarousel/owl.carousel.js"></script>
+<script src="vendor/jflickrfeed/jflickrfeed.js"></script>
+<script src="vendor/magnific-popup/jquery.magnific-popup.js"></script>
+<script src="vendor/vide/vide.js"></script>
+
+<!-- Theme Base, Components and Settings -->
+<script src="js/theme.js"></script>
+
+<!-- Specific Page Vendor and Views -->
+<script src="js/views/view.contact.js"></script>
+
+<!-- Theme Custom -->
+<script src="js/custom.js"></script>
+
+<!-- Theme Initialization Files -->
+<script src="js/theme.init.js"></script>
+
+<script src="http://maps.google.com/maps/api/js?sensor=false"></script>
+<script>
+
+	/*
+	Map Settings
 	
-			Find the Latitude and Longitude of your address:
-				- http://universimmedia.pagesperso-orange.fr/geo/loc.htm
-				- http://www.findlatitudeandlongitude.com/find-address-from-latitude-and-longitude/
+		Find the Latitude and Longitude of your address:
+			- http://universimmedia.pagesperso-orange.fr/geo/loc.htm
+			- http://www.findlatitudeandlongitude.com/find-address-from-latitude-and-longitude/
 	
-		*/
+	*/
 
-		// Map Markers
-		var mapMarkers = [{
-			address: "54 East 41st Street, New York, NY 10017",
-			html: "<strong>New York Office</strong><br>New York, NY 10017",
-			icon: {
-				image: "img/pin-logo.png",
-				iconsize: [154, 65],
-				iconanchor: [77, 65]
-			}
-		}];
-
-		// Map Initial Location
-		var initLatitude = 40.75213;
-		var initLongitude = -73.98200;
-
-		// Map Extended Settings
-		var mapSettings = {
-			controls: {
-				panControl: true,
-				zoomControl: true,
-				mapTypeControl: true,
-				scaleControl: true,
-				streetViewControl: true,
-				overviewMapControl: true
-			},
-			scrollwheel: false,
-			markers: mapMarkers,
-			latitude: initLatitude,
-			longitude: initLongitude,
-			zoom: 17
-		};
-
-		var map = $("#googlemaps").gMap(mapSettings),
-			mapRef = $("#googlemaps").data('gMap.reference');
-
-		// Map Center At
-		var mapCenterAt = function (options, e) {
-			e.preventDefault();
-			$("#googlemaps").gMap("centerAt", options);
+	// Map Markers
+	var mapMarkers = [{
+		address: "54 East 41st Street, New York, NY 10017",
+		html: "<strong>New York Office</strong><br>New York, NY 10017",
+		icon: {
+			image: "img/pin-logo.png",
+			iconsize: [154, 65],
+			iconanchor: [77, 65]
 		}
+	}];
 
-		// Create an array of styles.
-		var mapColor = "#E36159";
+	// Map Initial Location
+	var initLatitude = 40.75213;
+	var initLongitude = -73.98200;
 
-		var styles = [{
-			stylers: [{
-				hue: mapColor
-			}]
+	// Map Extended Settings
+	var mapSettings = {
+		controls: {
+			panControl: true,
+			zoomControl: true,
+			mapTypeControl: true,
+			scaleControl: true,
+			streetViewControl: true,
+			overviewMapControl: true
+		},
+		scrollwheel: false,
+		markers: mapMarkers,
+		latitude: initLatitude,
+		longitude: initLongitude,
+		zoom: 17
+	};
+
+	var map = $("#googlemaps").gMap(mapSettings),
+		mapRef = $("#googlemaps").data('gMap.reference');
+
+	// Map Center At
+	var mapCenterAt = function (options, e) {
+		e.preventDefault();
+		$("#googlemaps").gMap("centerAt", options);
+	}
+
+	// Create an array of styles.
+	var mapColor = "#E36159";
+
+	var styles = [{
+		stylers: [{
+			hue: mapColor
+		}]
+	}, {
+		featureType: "road",
+		elementType: "geometry",
+		stylers: [{
+			lightness: 0
 		}, {
-			featureType: "road",
-			elementType: "geometry",
-			stylers: [{
-				lightness: 0
-			}, {
-				visibility: "simplified"
-			}]
-		}, {
-			featureType: "road",
-			elementType: "labels",
-			stylers: [{
-				visibility: "off"
-			}]
-		}];
+			visibility: "simplified"
+		}]
+	}, {
+		featureType: "road",
+		elementType: "labels",
+		stylers: [{
+			visibility: "off"
+		}]
+	}];
 
-		var styledMap = new google.maps.StyledMapType(styles, {
-			name: "Styled Map"
-		});
+	var styledMap = new google.maps.StyledMapType(styles, {
+		name: "Styled Map"
+	});
 
-		mapRef.mapTypes.set('map_style', styledMap);
-		mapRef.setMapTypeId('map_style');
+	mapRef.mapTypes.set('map_style', styledMap);
+	mapRef.setMapTypeId('map_style');
 
-	</script>
+</script>
 
-	<!-- Google Analytics: Change UA-XXXXX-X to be your site's ID. Go to http://www.google.com/analytics/ for more information.
+<!-- Google Analytics: Change UA-XXXXX-X to be your site's ID. Go to http://www.google.com/analytics/ for more information.
 		<script type="text/javascript">
 		
 			var _gaq = _gaq || [];
