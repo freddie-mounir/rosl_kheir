@@ -5,7 +5,8 @@
 
 	<!-- Basic -->
 	<meta charset="utf-8">
-	<title>Contact Us | Tucson - Responsive HTML5 Template 2.1.0</title>
+	<title>رسل الخير للتنمية</title>
+	<link rel="shortcut icon" href="img/Logo without slogan.png" type="image/x-icon">
 	<meta name="keywords" content="HTML5 Template" />
 	<meta name="description" content="Tucson - Responsive HTML5 Template">
 	<meta name="author" content="okler.net">
@@ -20,7 +21,6 @@
 
 	<!-- Vendor CSS -->
 	<link rel="stylesheet" href="vendor/bootstrap/bootstrap.css">
-	<link rel="stylesheet" href="/css/skins/bootstrap.min.css">
 	<link rel="stylesheet" href="vendor/fontawesome/css/font-awesome.css">
 	<link rel="stylesheet" href="vendor/rs-plugin/css/settings.css">
 	<link rel="stylesheet" href="vendor/owlcarousel/owl.carousel.css">
@@ -55,9 +55,9 @@
 
 <body>
 
-	<div class="body" dir="rtl">
+	<div class="body">
 		<!-- header -->
-		<header id="header">
+		<header id="header" dir="rtl">
 			<!-- top header -->
 			<div class="top-header">
 				<div class="social-top flex-row">
@@ -80,9 +80,9 @@
 				</div>
 			</div>
 			<!-- navbar -->
-			<div class="d-flex align-items-center justify-content-around">
+			<div class="d-flex align-items-center justify-content-between">
 				<div id="nav-bar" class="d-flex align-items-center">
-					<div id="" class="d-flex align-items-center">
+					<div id="" class="d-flex align-items-center justify-content-between">
 						<ul class="nav-menu align-items-center">
 							<li class="nav-menu-list">
 								<a href="index.html">الرئيسية</a>
@@ -98,14 +98,15 @@
 							</li>
 							<li class="d-flex flex-row">
 								<!-- donate button -->
-								<button type="button" style="margin-left: 5px; border: none;" class="nav-menu-list"
-									data-toggle="modal" data-target="#test">
-									تبرع الان
-								</button>
+								<a>
+									<button type="button" class=" button-header" data-toggle="modal"
+										data-target="#donate">
+										تبرع الان
+									</button>
+								</a>
 								<!-- contact us button -->
-								<a class="color:teal" href="contact-us.html">
-									<button type="button" style="margin-left: 5px; border: none;"
-										class="nav-menu-list ">
+								<a href="contact-us.html">
+									<button type="button" class="button-header">
 										اتصل بنا
 									</button>
 								</a>
@@ -135,9 +136,8 @@
 								</div>
 							</div>
 							<!-- test -->
-							<div class="modal fade" id="test" tabindex="-1" role="dialog"
-								aria-labelledby="myModalLabel">
-								<div class="modal-dialog" role="document">
+							<div class="modal" id="test" tabindex="-1">
+								<div class="modal-dialog">
 									<div class="modal-content">
 										<div class="modal-header">
 											<h5 class="modal-title">Modal title</h5>
@@ -146,13 +146,7 @@
 											</button>
 										</div>
 										<div class="modal-body">
-											<form id="contactForm">
-												<iframe
-													src="https://docs.google.com/forms/d/e/1FAIpQLSdWQgq1NTpNeQvkGP-I7yNIuteAtVAhWbOs20PjYQPI7BbWaA/viewform?embedded=true"
-													width="500" height="700" frameborder="0" marginheight="900"
-													marginwidth="0">Loading…
-												</iframe>
-											</form>
+											<p>Modal body text goes here.</p>
 										</div>
 										<div class="modal-footer">
 											<button type="button" class="btn btn-secondary"
@@ -180,7 +174,7 @@
 	<div role="main" class="main" dir="rtl">
 
 		<!-- Google Maps -->
-		<div id="googlemaps" class="google-map mb-3"></div>
+		<div id="googlemaps" class="google-map margin"></div>
 
 		<div class="container">
 
@@ -192,8 +186,8 @@
 							<h4 class="appear-animation center" data-appear-animation="fadeInLeft">
 								<strong>المكتب الرئيسي</strong>
 							</h4>
-							<ul class="list-unstyled d-flex flex-col">
-								<li class="appear-animation align-self-start" data-appear-animation="fadeInLeft"
+							<ul class="list-unstyled d-flex flex-col align-items-start">
+								<li class="appear-animation"  data-appear-animation="fadeInLeft"
 									data-appear-animation-delay="300"><span class="icon-rounded"><i
 											class="fa fa-map-marker"></i></span> <strong>العنوان: </strong>
 								</li>
@@ -281,13 +275,13 @@
 		</div>
 
 		<!-- footer -->
-		<footer id="footer" dir="rtl">
+		<footer id="footer">
 			<div class="container">
 				<div class="row gap-3">
 					<!-- news -->
 					<div class="col-md-4">
 						<h4 class="center">اخر الاخبار</h4>
-						<ul class="nav nav-list primary push-bottom flex-col align-items-end">
+						<ul class="nav nav-list primary push-bottom flex-col center">
 							<li><a href="blog-post-1.html">
 									بناء اسقف لقرية...</a></li>
 							<li><a href="blog-post-2.html">
@@ -300,7 +294,7 @@
 					<!-- activities -->
 					<div class="col-md-3 center flex-col">
 						<h4 class="center">اخر الانشطة</h4>
-
+	
 						<ul class="list-unstyled recent-work">
 							<li>
 								<a class="thumb-info">
@@ -341,18 +335,18 @@
 					<!-- info -->
 					<div class="col-md-4">
 						<a href="index.html" class="logo push-bottom center">
-							<img alt="Tucson - Responsive HTML5 Template" src="img/Logo without slogan.png"
-								height="100px" width="100px">
+							<img alt="rosl el 5eer" src="img/Logo without slogan.png" height="100px"
+								width="100px">
 						</a>
 						<p><strong class="">رسل الخير</strong> هي مؤسسة تنموية خيرية اجتماعية
 							تهدف الي تنمية المجتمع وازدهاره<a href="/about-us.html" class="btn-flat btn-xs">المزيد
 							</a></p>
 						<div class="contact-details center">
-							<ul class="contact">
-								<li>
+							<ul class="contact d-flex flex-col">
+								<li class="float-right">
 									<p id="address">
-										<strong>العنوان :</strong>
 										<i class="fa fa-map-marker"></i>
+										<strong>العنوان :</strong>
 									</p>
 								</li>
 								<li>
@@ -368,7 +362,7 @@
 										<a href="mailto:mail@example.com">mail@example.com</a>
 									</p>
 								</li>
-
+	
 							</ul>
 						</div>
 					</div>

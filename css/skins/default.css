@@ -1,3 +1,6 @@
+* {
+	box-sizing: border-box;
+}
 
 .alternative-font {
 	color: #e36159;
@@ -11,62 +14,63 @@ p.drop-caps.secundary:first-child:first-letter {
 	background-color: #e36159;
 }
 
-ul.nav-pills > li.active > a {
+ul.nav-pills>li.active>a {
 	background-color: #e36159;
 }
 
-ul.nav-pills > li.active > a:hover,
-ul.nav-pills > li.active > a:focus {
+ul.nav-pills>li.active>a:hover,
+ul.nav-pills>li.active>a:focus {
 	background-color: #e36159;
 }
 
-.sort-source-wrapper .nav > li.active > a {
+.sort-source-wrapper .nav>li.active>a {
 	color: #e36159;
 }
 
-.sort-source-wrapper .nav > li.active > a:hover,
-.sort-source-wrapper .nav > li.active > a:focus {
+.sort-source-wrapper .nav>li.active>a:hover,
+.sort-source-wrapper .nav>li.active>a:focus {
 	color: #e36159;
 }
-	/* Labels */
+
+/* Labels */
 .label-primary {
 	background-color: #e36159;
 }
 
-.pagination > li > a,
-.pagination > li > span,
-.pagination > li > a:hover,
-.pagination > li > span:hover,
-.pagination > li > a:focus,
-.pagination > li > span:focus {
+.pagination>li>a,
+.pagination>li>span,
+.pagination>li>a:hover,
+.pagination>li>span:hover,
+.pagination>li>a:focus,
+.pagination>li>span:focus {
 	color: #e36159;
 }
 
-.pagination > .active > a,
-.pagination > .active > span,
-.pagination > .active > a:hover,
-.pagination > .active > span:hover,
-.pagination > .active > a:focus,
-.pagination > .active > span:focus {
+.pagination>.active>a,
+.pagination>.active>span,
+.pagination>.active>a:hover,
+.pagination>.active>span:hover,
+.pagination>.active>a:focus,
+.pagination>.active>span:focus {
 	background-color: #e36159;
 	border-color: #e36159;
 }
 
-body.dark .pagination > li > a,
-body.dark .pagination > li > span,
-body.dark .pagination > li > a:hover,
-body.dark .pagination > li > span:hover,
-body.dark .pagination > li > a:focus,
-body.dark .pagination > li > span:focus {
+body.dark .pagination>li>a,
+body.dark .pagination>li>span,
+body.dark .pagination>li>a:hover,
+body.dark .pagination>li>span:hover,
+body.dark .pagination>li>a:focus,
+body.dark .pagination>li>span:focus {
 	color: #e36159;
 }
 
-body.dark .pagination > .active > a,
-body.dark .pagination > .active > span,
-body.dark .pagination > .active > a:hover,
-body.dark .pagination > .active > span:hover,
-body.dark .pagination > .active > a:focus,
-body.dark .pagination > .active > span:focus {
+body.dark .pagination>.active>a,
+body.dark .pagination>.active>span,
+body.dark .pagination>.active>a:hover,
+body.dark .pagination>.active>span:hover,
+body.dark .pagination>.active>a:focus,
+body.dark .pagination>.active>span:focus {
 	background-color: #e36159;
 	border-color: #e36159;
 }
@@ -177,7 +181,7 @@ body.dark .pagination > .active > span:focus {
 }
 
 section.highlight {
-	background-color: #4fc1e9 !important;	
+	background-color: #4fc1e9 !important;
 	border-color: #4fc1e9 !important;
 }
 
@@ -185,7 +189,7 @@ section.toggle label {
 	color: #e36159;
 }
 
-section.toggle.active > label {
+section.toggle.active>label {
 	background-color: #e36159;
 	border-color: #e36159;
 	color: #FFF;
@@ -201,7 +205,7 @@ section.page-top.basic .page-top-info a {
 
 .feature-box .feature-box-icon {
 	background-color: #e36159;
-	
+
 
 }
 
@@ -398,7 +402,7 @@ ul.list.icons li i {
 	background-color: #e36159 !important;
 }
 
-#header nav ul.nav-main li.active > a {
+#header nav ul.nav-main li.active>a {
 	color: #e36159 !important;
 }
 
@@ -481,7 +485,7 @@ html.boxed .body {
 	justify-content: space-evenly;
 	align-items: center;
 	background-color: rgb(249, 247, 247);
-	width: 100%; 
+	width: 100%;
 	height: 30px;
 	margin-left: 5px;
 	margin-right: 10px;
@@ -497,7 +501,7 @@ html.boxed .body {
 	height: 20px;
 	direction: rtl;
 	align-items: center;
-	justify-content:center;
+	justify-content: center;
 
 }
 
@@ -508,6 +512,7 @@ html.boxed .body {
 	margin-right: 30px;
 	margin-top: 20px;
 }
+
 .nav-menu {
 	color: teal !important;
 	display: flex;
@@ -518,14 +523,14 @@ html.boxed .body {
 }
 
 .nav-menu-list {
-	color: teal !important; 
+	color: teal !important;
 	display: flex;
 	justify-content: space-around;
 	align-items: center;
 	list-style: none;
-	margin-top: 20px;	
+	margin-top: 20px;
 	margin: 10px;
-} 
+}
 
 
 
@@ -533,7 +538,7 @@ html.boxed .body {
 	color: blueviolet;
 	text-decoration: underline;
 	text-underline-offset: 5px;
-    transition: .5s ease-out;
+	transition: .5s ease-out;
 }
 
 #revolutionSlider {
@@ -543,7 +548,7 @@ html.boxed .body {
 .header-button {
 	color: white;
 	background-color: blue;
-	padding-top : 5px;
+	padding-top: 5px;
 	padding-bottom: 5px;
 	border-radius: 10%;
 	border: 2px solid white;
@@ -552,7 +557,7 @@ html.boxed .body {
 .header-button2 {
 	color: white;
 	background-color: teal;
-	padding-top : 5px;
+	padding-top: 5px;
 	padding-bottom: 5px;
 	border-radius: 10%;
 	border: 2px solid white;
@@ -585,6 +590,7 @@ h4 {
 	font-size: large;
 	padding: 10px;
 }
+
 .filters-container {
 	display: block;
 }
@@ -596,7 +602,7 @@ h4 {
 }
 
 .d-flex {
-	display: flex ;
+	display: flex;
 }
 
 .align-center {
@@ -617,7 +623,7 @@ h4 {
 .social-top {
 	list-style: none;
 	padding: 10px;
-	margin-top: 7px;	
+	margin-top: 7px;
 	justify-content: center;
 	color: blue;
 }
@@ -649,7 +655,7 @@ a {
 .button-header {
 	color: teal;
 	background-color: lightgray;
-	border: solid teal ;
+	border: solid teal;
 	border-radius: 5px;
 	margin: 5px;
 }
@@ -666,10 +672,28 @@ a {
 	align-items: end;
 }
 
+.align-items-start {
+	align-items: start;
+}
+
 .float-left {
 	float: left;
 }
 
 .img-ratio {
 	aspect-ratio: 16/9;
+}
+
+.top {
+	background: linear-gradient(135deg, #0db888, #12bccf, #0c96d1) fixed;
+	width: 100%;
+	height: 100px;
+}
+
+.top {
+	clip-path: polygon(0 0, 100% 0, 100% calc(100% - 42px), 50% 100%, 0 calc(100% - 42px));
+}
+
+html {
+	scroll-behavior: smooth;
 }
