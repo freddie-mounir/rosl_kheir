@@ -3,7 +3,7 @@
 
 <head>
 
-	<!-- Basic 1 -->
+	<!-- Basic -->
 	<meta charset="utf-8">
 	<title>رسل الخير للتنمية</title>
 	<link rel="shortcut icon" href="/img/Logo without slogan.png" type="image/x-icon">
@@ -21,6 +21,7 @@
 
 	<!-- Vendor CSS -->
 	<link rel="stylesheet" href="vendor/bootstrap/bootstrap.css">
+	<!-- <link rel="stylesheet" href="css/skins/bootstrap.min.css"> -->
 	<link rel="stylesheet" href="vendor/fontawesome/css/font-awesome.css">
 	<link rel="stylesheet" href="vendor/rs-plugin/css/settings.css">
 	<link rel="stylesheet" href="vendor/owlcarousel/owl.carousel.css">
@@ -62,13 +63,13 @@
 			<!-- top header -->
 			<div class="top-header" style="border-color: navy;">
 				<div class="social-top flex-row">
-					<ul class="flex-row">
+					<ul class="d-flex">
 						<li class="social-top"><a href="http://www.instagram.com/" target="_blank" rel="tooltip"
-								title="Instagram"><i class="fa fa-instagram"></i></a></li>
+								title="Instagram"><i class="fa fa-instagram" style="color: #8f1e60;"></i></a></li>
 						<li class="social-top"><a href="http://www.facebook.com/" target="_blank" rel="tooltip"
 								title="Facebook"><i class="fa fa-facebook" style="color: #3498DB;"></i></a></li>
 						<li class="social-top"><a href="http://www.youtube.com/" target="_blank" rel="tooltip"
-								title="youtube"><i class="fa fa-youtube"></i></a></li>
+								title="youtube"><i class="fa fa-youtube" style="color: #bb1c13;"></i></a></li>
 						<li class="social-top"><a href="http://www.linkedin.com/" target="_blank" rel="tooltip"
 								title="Linkedin"><i class="fa fa-linkedin" style="color: #4434DB;"></i></a></li>
 					</ul>
@@ -81,71 +82,93 @@
 				</div>
 			</div>
 			<!-- navbar -->
-			<div id="nav-bar" class="nav-bar">
-				<div id="nav-menu">
-					<ul class="nav-menu">
-						<li class="nav-menu-list">
-							<a href="index.html">الرئيسية</a>
-						</li>
-						<li class="nav-menu-list">
-							<a href="about-us.html">من نحن</a>
-						</li>
-						<li class="nav-menu-list">
-							<a href="blogs.html">الاخبار</a>
-						</li>
-						<li class="nav-menu-list">
-							<a href="activities.html">الانشطة</a>
-						</li>
-						<li class="flex-row">
-							<!-- donate button -->
-							<button type="button" style="margin-left: 5px; border: none;"
-								class="nav-menu-list nav-menu-list :hover" data-toggle="modal" data-target="#donate"
-								data-loading-text="Loading...">
-								تبرع الان
-							</button>
-							<!-- contact us button -->
-							<a href="contact-us.html">
-								<button type="button" style="margin-left: 5px; border: none;"
-									class="nav-menu-list nav-menu-list :hover">
-									اتصل بنا
-								</button>
-							</a>
-						</li>
-						<!-- donate modal -->
-						<div class="modal fade" id="donate" tabindex="-1" role="dialog" aria-labelledby="myModalLabel"
-							aria-hidden="true">
-							<div class="modal-dialog">
-								<div class="modal-content">
-									<div class="modal-header center">
-										<button type="button" class="close" data-dismiss="modal"
-											aria-hidden="true">&times;</button>
-										<h4 class="modal-title" id="myModalLabel"><strong>ساهم معنا</strong></h4>
-									</div>
-									<div class="modal-body center">
-										<form id="contactForm">
-											
-											<iframe
-												src="https://docs.google.com/forms/d/e/1FAIpQLSdWQgq1NTpNeQvkGP-I7yNIuteAtVAhWbOs20PjYQPI7BbWaA/viewform?embedded=true"
-												width="500" height="900" frameborder="0" marginheight="0"
-												marginwidth="0">Loading…
-											</iframe>
-											
+			<div class="d-flex align-items-center justify-content-between">
+				<div id="nav-bar" class="d-flex align-items-center">
+					<div id="" class="d-flex align-items-center justify-content-between">
+						<ul class="nav-menu align-items-center">
+							<li class="nav-menu-list">
+								<a href="index.html">الرئيسية</a>
+							</li>
+							<li class="nav-menu-list">
+								<a href="about-us.html">من نحن</a>
+							</li>
+							<li class="nav-menu-list">
+								<a href="blogs.html">الاخبار</a>
+							</li>
+							<li class="nav-menu-list">
+								<a href="activities.html">الانشطة</a>
+							</li>
+							<li class="d-flex flex-row">
+								<!-- donate button -->
+								<a>
+									<button type="button" class=" button-header" data-toggle="modal"
+										data-target="#donate">
+										تبرع الان
+									</button>
+								</a>
+								<!-- contact us button -->
+								<a href="contact-us.html">
+									<button type="button" class="button-header">
+										اتصل بنا
+									</button>
+								</a>
+							</li>
+							<!-- donate modal -->
+							<div class="modal fade" id="donate" tabindex="-1" role="dialog"
+								aria-labelledby="myModalLabel" aria-hidden="true">
+								<div class="modal-dialog">
+									<div class="modal-content">
+										<!-- modal header -->
+										<div class="modal-header center">
+											<button type="button" class="close" data-dismiss="modal"
+												aria-hidden="true">&times;</button>
+											<h4 class="modal-title" id="myModalLabel"><strong>ساهم معنا</strong></h4>
+										</div>
+										<!-- modal body -->
+										<div class="modal-body center">
+											<form id="contactForm">
+												<iframe
+													src="https://docs.google.com/forms/d/e/1FAIpQLSdWQgq1NTpNeQvkGP-I7yNIuteAtVAhWbOs20PjYQPI7BbWaA/viewform?embedded=true"
+													width="500" height="700" frameborder="0" marginheight="900"
+													marginwidth="0">Loading…
+												</iframe>
+											</form>
+										</div>
 									</div>
 								</div>
-								</form>
 							</div>
-
-						</div>
+							<!-- test -->
+							<div class="modal" id="test" tabindex="-1">
+								<div class="modal-dialog">
+									<div class="modal-content">
+										<div class="modal-header">
+											<h5 class="modal-title">Modal title</h5>
+											<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+												<span aria-hidden="true">&times;</span>
+											</button>
+										</div>
+										<div class="modal-body">
+											<p>Modal body text goes here.</p>
+										</div>
+										<div class="modal-footer">
+											<button type="button" class="btn btn-secondary"
+												data-dismiss="modal">Close</button>
+											<button type="button" class="btn btn-primary">Save changes</button>
+										</div>
+									</div>
+								</div>
+							</div>
+					</div>
+					</ul>
 				</div>
-				</ul>
-			</div>
-			<!-- logo -->
-			<div class="header" dir="rtl">
-				<div class="logo">
-					<a href="index.html">
-						<img alt="rosl" width="100" height="100" data-sticky-width="50" data-sticky-height="50"
-							src="img/Logo without slogan.png">
-					</a>
+				<!-- logo -->
+				<div class="">
+					<div class="logo" style="margin-left: 50px; margin-top: 0px;">
+						<a href="index.html">
+							<img alt="rosl" width="100" height="100" data-sticky-width="50" data-sticky-height="50"
+								src="img/Logo without slogan.png">
+						</a>
+					</div>
 				</div>
 			</div>
 	</div>
@@ -215,7 +238,7 @@
 			<div class="divider tall colored" style="margin-top: 10px;">
 				<i class="fa fa-star"></i>
 			</div>
-
+			<!-- about -->
 			<h2>من هي مؤسسة <strong>رسل الخير؟</strong></h2>
 			<p class="lead">نحن مؤسسة اجتماعية خيرية تهدف الي تنمية المجتمع من خلال تقديم
 				خدمات صحية وتربوية ورعوية لكل فئات المجتمع
@@ -224,10 +247,8 @@
 				المسنين و الاطفال ذوي الاعاقة والمسجونين وخدمات اخري
 			</h3>
 		</div>
-		<!-- end of who is -->
-		<br></br>
 		<!-- services -->
-		<div class="container">
+		<div class="container" dir="rtl">
 			<div class="row">
 				<div class="col-md-12">
 					<div class="row">
@@ -306,330 +327,355 @@
 			</div>
 		</div>
 		<!-- end of services -->
+		<!-- divider -->
+		<a href="#scroll-to-activities">
+			<div id="top" class="top">
+			</div>
+		</a>
+		<br id="scroll-to-activities"></br>
 		<!-- activities -->
-		<br></br>
-		<div class="divider tall colored">
+		<div class="divider tall colored" >
 			<i class="fa fa-star"></i>
 		</div>
-		<h2 class="center">انشطة مؤسسة <strong>رسل الخير؟</strong></h2>
-		<div class="container">
-			<div class="row">
-				<div data-appear-animation="fadeInDown" class="appear-animation">
-					<div class="row featured-boxes secundary">
-						<div class="col-md-2">
-							<div data-appear-animation="bounceIn" data-appear-animation-delay="600"
-								class="appear-animation">
-								<div class="featured-box featured-box-primary">
-									<div class="box-content">
-										<img src="/img/icons/help.png" alt="" height="70px" width="70px">
-									</div>
+		<h2 id="activities" class="center">انشطة مؤسسة <strong class="center">رسل الخير</strong></h2>
+		<br></br>
+		<!-- all activities -->
+		<!-- all -->
+		<div class=" float-right col-md-12">
+			<!-- first -->
+			<div data-appear-animation="fadeInDown" class="appear-animation col-md-12">
+				<div class="featured-boxes secundary d-flex justify-content-between float-right">
+					<div class="">
+						<div data-appear-animation="bounceIn" data-appear-animation-delay="600"
+							class="appear-animation">
+							<div class="featured-box featured-box-primary">
+								<div class="box-content">
+									<img src="img/icons/help.png" alt="" height="70px" width="70px">
 								</div>
 							</div>
 						</div>
-						<div class="col-md-10">
-							<h3 class="short dark">المساعدات والخدمات الاجتماعية</h3>
-							<h5 class="short">تقديم المساعدات المادية والعينية بكافة انواعها</h5>
-							<p>
-								ومنها انشاء دور المناسبات، وانشاء المقابر لدفن الموتي، المساهمة في توصيل المياه
-								ومساعدة اللاجئين
-							</p>
-						</div>
+					</div>
+					<div class="d-flex flex-col center margin">
+						<h3 class="short dark center">المساعدات والخدمات الاجتماعية</h3>
+						<h5 class="short align-self-end">تقديم المساعدات المادية والعينية بكافة انواعها</h5>
+						<p class="align-self-end">
+							ومنها انشاء دور المناسبات، وانشاء المقابر لدفن الموتي، المساهمة في توصيل المياه
+							ومساعدة اللاجئين
+						</p>
 					</div>
 				</div>
+			</div>
+			<hr class="invisible tall">
 
-				<div data-appear-animation="fadeInDown" class="appear-animation">
-					<div class="row">
-						<div data-appear-animation="fadeIn" data-appear-animation-delay="800" class="appear-animation">
-							<div class="col-md-2 center push-bottom">
-								<span class="icon-rounded"><i class="fa fa-plus"></i></span>
-							</div>
-						</div>
-					</div>
-				</div>
-
-				<div data-appear-animation="fadeInDown" class="appear-animation">
-					<div class="row featured-boxes secundary">
-						<div class="col-md-2">
-							<div data-appear-animation="bounceIn" data-appear-animation-delay="600"
-								class="appear-animation">
-								<div class="featured-box featured-box-primary">
-									<div class="box-content">
-										<img src="/img/icons/syringe.png" alt="" height="70px" width="70px">
-									</div>
+			<!-- second -->
+			<div data-appear-animation="fadeInDown" class="appear-animation col-md-12">
+				<div class="row featured-boxes secundary d-flex justify-content-around"
+					data-appear-animation="fadeInDown" class="appear-animation center">
+					<div>
+						<div data-appear-animation="bounceIn" data-appear-animation-delay="600"
+							class="appear-animation">
+							<div class="featured-box featured-box-primary">
+								<div class="box-content">
+									<img src="img/icons/syringe.png" alt="" height="70px" width="70px">
 								</div>
 							</div>
 						</div>
-						<div class="col-md-10">
-							<h3 class="short dark">الخدمات الصحية</h3>
-							<h5 class="short">تقديم الخدمات الصحية بكل انواعها</h5>
-							<p>
-								ومنها انشاء المستوصفات والمستشفيات والمراكز الطبية، المشاركة في القوافل الطبية،
-								تجميع الادوية الزائدة عن حاجة المرضي
-								، وتوفير الادوية المطلوبة
-							</p>
-						</div>
+					</div>
+					<div class="d-flex flex-col center margin">
+						<h3 class="short dark align-self-end">الخدمات الصحية</h3>
+						<h5 class="short align-self-end">تقديم الخدمات الصحية بكل انواعها</h5>
+						<p class="align-self-end">
+							ومنها انشاء المستوصفات والمستشفيات والمراكز الطبية، المشاركة في القوافل الطبية،
+							تجميع الادوية الزائدة عن حاجة المرضي
+							، وتوفير الادوية المطلوبة
+						</p>
 					</div>
 				</div>
-
-				<div data-appear-animation="fadeInDown" class="appear-animation">
-					<div class="row">
-						<div data-appear-animation="fadeIn" data-appear-animation-delay="800" class="appear-animation">
-							<div class="col-md-2 center push-bottom">
-								<span class="icon-rounded"><i class="fa fa-plus"></i></span>
-							</div>
-						</div>
-					</div>
-				</div>
-
-				<div data-appear-animation="fadeInDown" class="appear-animation">
-					<div class="row featured-boxes secundary">
-						<div class="col-md-2">
-							<div data-appear-animation="bounceIn" data-appear-animation-delay="600"
-								class="appear-animation">
-								<div class="featured-box featured-box-primary">
-									<div class="box-content">
-										<img src="/img/icons/info.png" alt="" height="70px" width="70px">
-									</div>
+			</div>
+			<hr class="invisible tall">
+			<!-- third -->
+			<div data-appear-animation="fadeInDown" class="appear-animation col-md-12 float-right">
+				<div class="row featured-boxes secundary d-flex justify-content-between float-right"
+					data-appear-animation="fadeInDown" class="appear-animation center">
+					<div>
+						<div data-appear-animation="bounceIn" data-appear-animation-delay="600"
+							class="appear-animation align-items-start">
+							<div class="featured-box featured-box-primary">
+								<div class="box-content">
+									<img src="img/icons/culture.png" alt="" height="70px" width="70px">
 								</div>
 							</div>
 						</div>
-						<div class="col-md-10">
-							<h3 class="short dark">الانشطة الثقافية والعلمية</h3>
-							<h5 class="short">تساهم رسل الخير بكثير من الانشطة الثقافية</h5>
-							<p>
-								نقوم باقامة الندوات والمحاضرات الثقافية، انشاء المكتبات الثقافية والعلمية والدينية،
-								اشاء نادي اجتماعي وتنظيم رحلات ثقافية وترفيهية للاعضاء والمؤسسين وتدريب الجاسب
-								اللالي
-								والصيانة
-							</p>
-						</div>
+					</div>
+					<div class="d-flex flex-col margin">
+						<h3 class="short dark center">الانشطة الثقافية والعلمية</h3>
+						<h5 class="short center">تساهم رسل الخير بكثير من الانشطة الثقافية</h5>
+						<p class="center">
+							ومنها نقوم باقامة الندوات والمحاضرات الثقافية، انشاء المكتبات الثقافية والعلمية والدينية،
+							اشاء نادي اجتماعي وتنظيم رحلات ثقافية وترفيهية للاعضاء والمؤسسين
+						</p>
 					</div>
 				</div>
-
-				<div data-appear-animation="fadeInDown" class="appear-animation">
-					<div class="row">
-						<div data-appear-animation="fadeIn" data-appear-animation-delay="800" class="appear-animation">
-							<div class="col-md-2 center push-bottom">
-								<span class="icon-rounded"><i class="fa fa-plus"></i></span>
-							</div>
-						</div>
-					</div>
-				</div>
-
-				<div data-appear-animation="fadeInDown" class="appear-animation">
-					<div class="row featured-boxes secundary">
-						<div class="col-md-2">
-							<div data-appear-animation="bounceIn" data-appear-animation-delay="600"
-								class="appear-animation">
-								<div class="featured-box featured-box-primary">
-									<div class="box-content">
-										<img src="/img/icons/mother.png" alt="" height="70px" width="70px">
-									</div>
+			</div>
+			<hr class="invisible tall">
+			<!-- fourth -->
+			<div data-appear-animation="fadeInDown" class="appear-animation col-md-12">
+				<div class="row featured-boxes secundary d-flex justify-content-around"
+					data-appear-animation="fadeInDown" class="appear-animation center">
+					<div>
+						<div data-appear-animation="bounceIn" data-appear-animation-delay="600"
+							class="appear-animation">
+							<div class="featured-box featured-box-primary">
+								<div class="box-content">
+									<img src="img/icons/mother.png" alt="" height="70px" width="70px">
 								</div>
 							</div>
 						</div>
-						<div class="col-md-10">
-							<h3 class="short dark">رعاية الامومة والطفولة</h3>
-							<h5 class="short">تهتم مؤسسة رسل الخير بدور الام والطفل في المجتمع</h5>
-							<p>
-								من ضمن انشطة المؤسسة اقامة دور حضانة ومكتبات للاطفال وحدائق ودور رعاية للاطفال
-								والايتام وخدمات الرعاية البديلة
-							</p>
-						</div>
+					</div>
+					<div class="d-flex flex-col center margin">
+						<h3 class="short dark center">رعاية الامومة والطفولة</h3>
+						<h5 class="short center">تقديم الخدمات الصحية بكل انواعها</h5>
+						<p class="center">
+							تهتم مؤسسة رسل الخير بدور الام والطفل في المجتمع
+							من ضمن انشطة المؤسسة اقامة دور حضانة ومكتبات للاطفال وحدائق ودور رعاية للاطفال
+							والايتام وخدمات الرعاية البديلة
+						</p>
 					</div>
 				</div>
-
-
-				<hr class="invisible tall">
+				<!-- end of activities -->
+				<!-- counter -->
+				<section class="featured highlight footer" style="margin-bottom: 10px;">
+					<div class="container">
+						<div class="row center counters">
+							<div class="col-md-3">
+								<div data-appear-animation="bounceIn" data-appear-animation-delay="0">
+									<strong data-to="1000">0</strong>
+									<label>لاجئين</label>
+								</div>
+							</div>
+							<div class="col-md-3">
+								<div data-appear-animation="bounceIn" data-appear-animation-delay="200">
+									<strong data-to="3500">0</strong>
+									<label>ايتام</label>
+								</div>
+							</div>
+							<div class="col-md-3">
+								<div data-appear-animation="bounceIn" data-appear-animation-delay="400">
+									<strong data-to="750">0</strong>
+									<label>مشردين</label>
+								</div>
+							</div>
+							<div class="col-md-3">
+								<div data-appear-animation="bounceIn" data-appear-animation-delay="600">
+									<strong data-to="4500">0</strong>
+									<label>فقراء</label>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
 
 			</div>
-			<!-- end of activities -->
-			<!-- counter -->
-			<section class="featured highlight footer">
+			<!-- end of counter -->
+			<!-- footer -->
+			<footer id="footer">
 				<div class="container">
-					<div class="row center counters">
-						<div class="col-md-3">
-							<div data-appear-animation="bounceIn" data-appear-animation-delay="0">
-								<strong data-to="1000">0</strong>
-								<label>لاجئين</label>
+					<div class="row gap-3">
+						<!-- news -->
+						<div class="col-md-4">
+							<h4 class="center">اخر الاخبار</h4>
+							<ul class="nav nav-list primary push-bottom flex-col center">
+								<li><a href="blog-post-1.html">
+										بناء اسقف لقرية...</a></li>
+								<li><a href="blog-post-2.html">
+										توزيع كرتونة مواد غذائية...</a></li>
+								<li><a href="blog-post-3.html">
+										تقديم صدقات عيد الاضحي...</a></li>
+								<li><a href="blog-post-4.html">بناء مسجد جديد بقرية...</a></li>
+							</ul>
+						</div>
+						<!-- activities -->
+						<div class="col-md-3 center flex-col">
+							<h4 class="center">اخر الانشطة</h4>
+
+							<ul class="list-unstyled recent-work">
+								<li>
+									<a class="thumb-info">
+										<img class="img-responsive" src="" alt="">
+									</a>
+								</li>
+								<li>
+									<a class="thumb-info">
+										<img class="" src="/img/mosque.jpeg" height="65px" alt="">
+									</a>
+								</li>
+								<li>
+									<a class="thumb-info">
+										<img src="img/medicines.jpeg" height="65px" alt="">
+									</a>
+								</li>
+								<li>
+									<a class="thumb-info">
+										<img src="img/medical day.jpeg" height="65px" alt="">
+									</a>
+								</li>
+								<li>
+									<a class="thumb-info">
+										<img src="img/quran.jpg" height="65px" alt="">
+									</a>
+								</li>
+								<li>
+									<a class="thumb-info">
+										<img src="img/poor.jpg" height="65px" alt="">
+									</a>
+								</li>
+							</ul>
+							<div class="center">
+								<a href="/activities.html" class="center btn-xs">المزيد
+									<i class="fa fa-arrow-left"></i></a>
 							</div>
 						</div>
-						<div class="col-md-3">
-							<div data-appear-animation="bounceIn" data-appear-animation-delay="200">
-								<strong data-to="3500">0</strong>
-								<label>ايتام</label>
-							</div>
-						</div>
-						<div class="col-md-3">
-							<div data-appear-animation="bounceIn" data-appear-animation-delay="400">
-								<strong data-to="750">0</strong>
-								<label>مشردين</label>
-							</div>
-						</div>
-						<div class="col-md-3">
-							<div data-appear-animation="bounceIn" data-appear-animation-delay="600">
-								<strong data-to="4500">0</strong>
-								<label>فقراء</label>
+						<!-- info -->
+						<div class="col-md-4">
+							<a href="index.html" class="logo push-bottom center">
+								<img alt="rosl el 5eer" src="img/Logo without slogan.png" height="100px" width="100px">
+							</a>
+							<p><strong class="">رسل الخير</strong> هي مؤسسة تنموية خيرية اجتماعية
+								تهدف الي تنمية المجتمع وازدهاره<a href="/about-us.html" class="btn-flat btn-xs">المزيد
+								</a></p>
+							<div class="contact-details center">
+								<ul class="contact d-flex flex-col">
+									<li class="float-right">
+										<p id="address">
+											<i class="fa fa-map-marker"></i>
+											<strong>العنوان :</strong>
+										</p>
+									</li>
+									<li>
+										<p>
+											<i class="fa fa-phone"></i>
+											<strong>Phone:</strong> (123) 456-7890
+										</p>
+									</li>
+									<li>
+										<p>
+											<strong>Email:</strong>
+											<i class="fa fa-envelope"></i>
+											<a href="mailto:mail@example.com">mail@example.com</a>
+										</p>
+									</li>
+
+								</ul>
 							</div>
 						</div>
 					</div>
 				</div>
-			</section>
-
+				<div class="footer-copyright">
+					<div class="container">
+						<div class="row">
+							<div class="col-md-6">
+								<p>Copyright © 2024. All Rights Reserved.</p>
+							</div>
+							<div class="col-md-6">
+								<ul class="social-icons">
+									<li><a href="http://www.twitter.com/" target="_blank" rel="tooltip"
+											title="Twitter"><i class="fa fa-twitter"></i></a></li>
+									<li><a href="http://www.facebook.com/" target="_blank" rel="tooltip"
+											title="Facebook"><i class="fa fa-facebook"></i></a></li>
+									<li><a href="http://www.google.com/" target="_blank" rel="tooltip"
+											title="Google+"><i class="fa fa-google-plus"></i></a></li>
+									<li><a href="http://www.linkedin.com/" target="_blank" rel="tooltip"
+											title="Linkedin"><i class="fa fa-linkedin"></i></a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</footer>
 		</div>
-		<!-- end of counter -->
-		<!-- footer -->
-		<footer id="footer" dir="rtl">
-			<div class="container">
-				<div class="row">
-					<div class="col-md-4">
-						<h4 class="center">اخر الاخبار</h4>
-						<ul class="nav nav-list primary push-bottom">
-							<li><a href="blog-post-1.html">
-									بناء اسقف لقرية...</a></li>
-							<li><a href="blog-post-2.html">
-									توزيع كرتونة مواد غذائية...</a></li>
-							<li><a href="blog-post-3.html">
-									تقديم صدقات عيد الاضحي...</a></li>
-							<li><a href="blog-post-4.html">بناء مسجد جديد بقرية...</a></li>
-						</ul>
-					</div>
-					<div class="col-md-3 center flex-col">
-						<h4 class="center">اخر الانشطة</h4>
 
-						<ul class="list-unstyled recent-work">
-							<li>
-								<a class="thumb-info" href="portfolio-single.html">
-									<img class="img-responsive" src="" alt="">
-								</a>
-							</li>
-							<li>
-								<a class="thumb-info" href="portfolio-single.html">
-									<img class="" src="/img/mosque.jpeg" height="65px" alt="">
-								</a>
-							</li>
-							<li>
-								<a class="thumb-info" href="portfolio-single.html">
-									<img src="img/medicines.jpeg" height="65px" alt="">
-								</a>
-							</li>
-							<li>
-								<a class="thumb-info" href="portfolio-single.html">
-									<img src="img/medical day.jpeg" height="65px" alt="">
-								</a>
-							</li>
-							<li>
-								<a class="thumb-info" href="portfolio-single.html">
-									<img src="img/quran.jpg" height="65px" alt="">
-								</a>
-							</li>
-							<li>
-								<a class="thumb-info" href="portfolio-single.html">
-									<img src="img/poor.jpg" height="65px" alt="">
-								</a>
-							</li>
-						</ul>
-						<div class="center">
-							<a href="/activities.html" class="center btn-xs">المزيد
-								<i class="fa fa-arrow-left"></i></a>
-						</div>
-					</div>
-					<div class="col-md-3">
-						<a href="index.html" class="logo push-bottom center">
-							<img alt="Tucson - Responsive HTML5 Template" src="img/Logo without slogan.png"
-								height="100px" width="100px">
-						</a>
-						<p><strong class="fs-5">رسل الخير</strong> هي مؤسسة تنموية خيرية اجتماعية
-							تهدف الي تنمية المجتمع وازدهاره<a href="/about-us.html" class="btn-flat btn-xs">المزيد
-								<i class="fa fa-arrow-left"></i></a></p>
-						<div class="contact-details">
-							<ul class="contact">
-								<li>
-									<p id="address">
-										<i class="fa fa-map-marker"></i>
-										<strong>العنوان:</strong>
-									</p>
-								</li>
-								<li>
-									<p><i class="fa fa-phone"></i> <strong>Phone:</strong> (123) 456-7890</p>
-								</li>
-								<li>
-									<p><i class="fa fa-envelope"></i> <strong>Email:</strong> <a
-											href="mailto:mail@example.com">mail@example.com</a></p>
-								</li>
-								<script>
-									const listEl = document.queryselector('#address');
+		<!-- Vendor -->
+		<script src="vendor/jquery/jquery.js"></script>
+		<script src="vendor/jquery.appear/jquery.appear.js"></script>
+		<script src="vendor/jquery.easing/jquery.easing.js"></script>
+		<script src="vendor/jquery-cookie/jquery-cookie.js"></script>
+		<!-- <script src="vendor/bootstrap/bootstrap.js"></script> -->
+		<script src="vendor/common/common.js"></script>
+		<script src="vendor/rs-plugin/js/jquery.themepunch.tools.min.js"></script>
+		<script src="vendor/rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
+		<script src="vendor/jquery.validation/jquery.validation.js"></script>
+		<script src="vendor/jquery.stellar/jquery.stellar.js"></script>
+		<script src="vendor/jquery.easy-pie-chart/jquery.easy-pie-chart.js"></script>
+		<script src="vendor/jquery.gmap/jquery.gmap.js"></script>
+		<script src="vendor/twitterjs/twitter.js"></script>
+		<script src="vendor/isotope/jquery.isotope.js"></script>
+		<script src="vendor/owlcarousel/owl.carousel.js"></script>
+		<script src="vendor/jflickrfeed/jflickrfeed.js"></script>
+		<script src="vendor/magnific-popup/jquery.magnific-popup.js"></script>
+		<script src="vendor/vide/vide.js"></script>
 
-									fetch('./address.json')
-										.then(res => res.json)
-										.then(data => {
-											data.forEach(post => {
-												listEl.insertAdjacentHTML('beforeend', <p>${post.address}</p>)
-											})
-										})
-								</script>
-							</ul>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class="footer-copyright">
-				<div class="container">
-					<div class="row">
-						<div class="col-md-6">
-							<p>Copyright © 2024. All Rights Reserved.</p>
-						</div>
-						<div class="col-md-6">
-							<ul class="social-icons">
-								<li><a href="http://www.twitter.com/" target="_blank" rel="tooltip" title="Twitter"><i
-											class="fa fa-twitter"></i></a></li>
-								<li><a href="http://www.facebook.com/" target="_blank" rel="tooltip" title="Facebook"><i
-											class="fa fa-facebook"></i></a></li>
-								<li><a href="http://www.google.com/" target="_blank" rel="tooltip" title="Google+"><i
-											class="fa fa-google-plus"></i></a></li>
-								<li><a href="http://www.linkedin.com/" target="_blank" rel="tooltip" title="Linkedin"><i
-											class="fa fa-linkedin"></i></a></li>
-							</ul>
-						</div>
-					</div>
-				</div>
-			</div>
-		</footer>
-	</div>
+		<!-- Theme Base, Components and Settings -->
+		<script src="js/theme.js"></script>
 
-	<!-- Vendor -->
-	<script src="vendor/jquery/jquery.js"></script>
-	<script src="vendor/jquery.appear/jquery.appear.js"></script>
-	<script src="vendor/jquery.easing/jquery.easing.js"></script>
-	<script src="vendor/jquery-cookie/jquery-cookie.js"></script>
-	<script src="vendor/bootstrap/bootstrap.js"></script>
-	<script src="vendor/common/common.js"></script>
-	<script src="vendor/rs-plugin/js/jquery.themepunch.tools.min.js"></script>
-	<script src="vendor/rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
-	<script src="vendor/jquery.validation/jquery.validation.js"></script>
-	<script src="vendor/jquery.stellar/jquery.stellar.js"></script>
-	<script src="vendor/jquery.easy-pie-chart/jquery.easy-pie-chart.js"></script>
-	<script src="vendor/jquery.gmap/jquery.gmap.js"></script>
-	<script src="vendor/twitterjs/twitter.js"></script>
-	<script src="vendor/isotope/jquery.isotope.js"></script>
-	<script src="vendor/owlcarousel/owl.carousel.js"></script>
-	<script src="vendor/jflickrfeed/jflickrfeed.js"></script>
-	<script src="vendor/magnific-popup/jquery.magnific-popup.js"></script>
-	<script src="vendor/vide/vide.js"></script>
+		<!-- Theme Custom -->
+		<script src="js/custom.js"></script>
 
-	<!-- Theme Base, Components and Settings -->
-	<script src="js/theme.js"></script>
+		<!-- Theme Initialization Files -->
+		<script src="js/theme.init.js"></script>
 
-	<!-- Specific Page Vendor and Views -->
-	<script src="js/views/view.home.js"></script>
+		<!-- Google Analytics: Change UA-XXXXX-X to be your site's ID. Go to http://www.google.com/analytics/ for more information.
+		<script type="text/javascript">
+		
+			var _gaq = _gaq || [];
+			_gaq.push(['_setAccount', 'UA-12345678-1']);
+			_gaq.push(['_trackPageview']);
+		
+			(function() {
+			var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+			ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+			var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+			})();
+		
+		</script>
+		 -->
 
-	<!-- Theme Custom -->
-	<script src="js/custom.js"></script>
+</body>
 
-	<!-- Theme Initialization Files -->
-	<script src="js/theme.init.js"></script>
+</html>
+</div>
 
-	<!-- Google Analytics: Change UA-XXXXX-X to be your site's ID. Go to http://www.google.com/analytics/ for more information.
+<!-- Vendor -->
+<script src="vendor/jquery/jquery.js"></script>
+<script src="vendor/jquery.appear/jquery.appear.js"></script>
+<script src="vendor/jquery.easing/jquery.easing.js"></script>
+<script src="vendor/jquery-cookie/jquery-cookie.js"></script>
+<script src="vendor/rs-plugin/js/jquery.themepunch.tools.min.js"></script>
+<script src="vendor/bootstrap/bootstrap.js"></script>
+<script src="vendor/rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
+<script src="vendor/jquery.validation/jquery.validation.js"></script>
+<script src="vendor/jquery.stellar/jquery.stellar.js"></script>
+<script src="vendor/jquery.easy-pie-chart/jquery.easy-pie-chart.js"></script>
+<script src="vendor/jquery.gmap/jquery.gmap.js"></script>
+<script src="vendor/twitterjs/twitter.js"></script>
+<script src="vendor/isotope/jquery.isotope.js"></script>
+<script src="vendor/owlcarousel/owl.carousel.js"></script>
+<script src="vendor/jflickrfeed/jflickrfeed.js"></script>
+<script src="vendor/magnific-popup/jquery.magnific-popup.js"></script>
+<script src="vendor/vide/vide.js"></script>
+
+<!-- Theme Base, Components and Settings -->
+<script src="js/theme.js"></script>
+
+<!-- Specific Page Vendor and Views -->
+<script src="js/views/view.home.js"></script>
+
+<!-- Theme Custom -->
+<script src="js/custom.js"></script>
+
+<!-- Theme Initialization Files -->
+<!-- <script src="js/theme.init.js"></script> -->
+
+<!-- Google Analytics: Change UA-XXXXX-X to be your site's ID. Go to http://www.google.com/analytics/ for more information.
 		<script type="text/javascript">
 		
 			var _gaq = _gaq || [];
